@@ -48,8 +48,6 @@ desafio-fullstack-veritas/
 │
 └── README.md
 
-yaml
-Copiar código
 
 ---
 
