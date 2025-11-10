@@ -1,21 +1,21 @@
 # 🧩 Desafio Fullstack Veritas — Mini Kanban de Tarefas
 
-Este projeto foi desenvolvido como parte do **Desafio Fullstack da Veritas**, com o objetivo de implementar um **mini Kanban de tarefas** utilizando **React (frontend)** e **Go (backend)**, com comunicação via **API REST**.
+Este projeto foi desenvolvido como parte do **Desafio Fullstack da Veritas**, com o objetivo de implementar um mini Kanban de tarefas utilizando **React (frontend)** e **Go (backend)**, com comunicação via **API REST**.
 
 ---
 
 ## 🚀 Tecnologias Utilizadas
 
-### **Frontend**
-- React 19 + Vite  
-- Hooks e estados locais (`useState`, `useEffect`)  
-- Comunicação via `fetch` com o backend  
-- CSS modular (estilo simples e responsivo)
+### 🖥️ Frontend
+- **React 19 + Vite**
+- Hooks (`useState`, `useEffect`)
+- Comunicação via `fetch` com o backend
+- **CSS modular** (estilo simples e responsivo)
 
-### **Backend**
-- Go 1.25  
-- `net/http` para rotas REST  
-- `github.com/rs/cors` para configuração de CORS  
+### ⚙️ Backend
+- **Go 1.25**
+- `net/http` para rotas REST
+- `github.com/rs/cors` para configuração de CORS
 - Armazenamento em memória (slice de `Task`)
 
 ---
@@ -48,13 +48,14 @@ desafio-fullstack-veritas/
 │
 └── README.md
 
+yaml
+Copiar código
 
 ---
 
 ## ⚙️ Como Executar
 
-### **1️⃣ Backend (Go)**
-
+### 1️⃣ Backend (Go)
 Dentro da pasta `/backend`:
 
 ```bash
@@ -100,7 +101,7 @@ As colunas fixas (“A Fazer”, “Em Progresso”, “Concluídas”) represen
 
 ⚠️ Limitações Conhecidas
 Em alguns ambientes locais, o CORS pode falhar ao executar a requisição OPTIONS pré-flight (como no PowerShell ou Vite Dev Server).
-✅ O backend já trata corretamente o CORS via github.com/rs/cors, o erro pode ser isolado ao ambiente de execução.
+✅ O backend já trata corretamente o CORS via github.com/rs/cors; o erro pode ser isolado ao ambiente de execução.
 
 Não há persistência de dados (ao reiniciar o backend, as tarefas são resetadas).
 
@@ -126,15 +127,6 @@ Representa as principais ações do usuário dentro do sistema Kanban.
 Demonstra como os dados trafegam entre o Frontend (React), o Backend (Go) e o armazenamento em memória.
 📁 Arquivo: /docs/data-flow.png
 
-🧠 Decisões Técnicas (Resumo)
-O Go foi escolhido pelo desempenho e facilidade em expor APIs RESTful simples.
-
-O React foi utilizado para fornecer uma UI reativa e modular.
-
-O armazenamento foi mantido em memória para simplificar o MVP.
-
-Opcionalmente, poderia persistir as tarefas em storage.json.
-
 🧾 Licença
 Este projeto foi desenvolvido exclusivamente para fins de avaliação técnica no processo seletivo da
 Veritas Consultoria Empresarial – Florianópolis, 2025.
@@ -157,4 +149,4 @@ Organização modular e boas práticas
 
 Clareza técnica e planejamento de melhorias
 
-Este projeto cumpre o escopo proposto no Desafio Fullstack Veritas e mostra minha capacidade de construir aplicações web completas, documentadas e bem estruturadas.
+✅ Este projeto cumpre o escopo proposto no Desafio Fullstack Veritas e demonstra minha capacidade de construir aplicações web completas, documentadas e bem estruturadas.
